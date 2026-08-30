@@ -1,0 +1,12 @@
+/* index.css */
+
+.counter {
+  text-align: center;
+}
+
+.counter button {
+  font-size: 25px;
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+}
